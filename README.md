@@ -17,9 +17,9 @@ To create a 3D model from given orthographic projection.
 
 <img width="617" height="457" alt="Screenshot 2026-11-29 164630" src="https://github.com/user-attachments/assets/f8ea7e44-c6fd-4c93-a479-0ce860a7ed90" />
 
-<img width="482" height="381" alt="Screenshot 2026-11-29 164450" src="https://github.com/user-attachments/assets/c65a857e-fb58-4ce8-9a1e-2364a91c9991" />
+<img width="617" height="457" alt="Screenshot 2026-11-29 164450" src="https://github.com/user-attachments/assets/c65a857e-fb58-4ce8-9a1e-2364a91c9991" />
 
-<img width="492" height="340" alt="Screenshot 2026-11-29 164531" src="https://github.com/user-attachments/assets/d265cf18-7721-4cce-b07e-09a17d221bfa" />
+<img width="617" height="457" alt="Screenshot 2026-11-29 164531" src="https://github.com/user-attachments/assets/d265cf18-7721-4cce-b07e-09a17d221bfa" />
 
 
 * Select the XY plane and create a sketch.
