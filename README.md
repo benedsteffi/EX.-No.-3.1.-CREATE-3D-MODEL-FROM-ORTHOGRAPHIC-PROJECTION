@@ -1,5 +1,5 @@
 # EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+## DATE:29/11/2026
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +11,31 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="617" height="457" alt="Screenshot 2026-11-29 164253" src="https://github.com/user-attachments/assets/bf2b306a-7d0f-49c5-8c05-805315332371" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+<img width="422" height="296" alt="Screenshot 2026-11-29 164630" src="https://github.com/user-attachments/assets/f8ea7e44-c6fd-4c93-a479-0ce860a7ed90" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="482" height="381" alt="Screenshot 2026-11-29 164450" src="https://github.com/user-attachments/assets/c65a857e-fb58-4ce8-9a1e-2364a91c9991" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+<img width="492" height="340" alt="Screenshot 2026-11-29 164531" src="https://github.com/user-attachments/assets/d265cf18-7721-4cce-b07e-09a17d221bfa" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
+* Select the XY plane and create a sketch.
+* Draw a rectangle of 52 mm × 41 mm using the Line tool.
+* Finish the sketch and use Extrude to create the base.
+* Select the top face and create a circle of 17 mm diameter at the required position
+* Use Extrude Cut to create the circular hole.
+* Select the side face and sketch another circle of 16 mm diameter.
+* Extrude the circle outward by 36 mm to create the cylindrical projection.
+* Check the final model using the Isometric View.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
-
+<img width="706" height="426" alt="Screenshot 2026-11-29 165801" src="https://github.com/user-attachments/assets/132a07e5-f35a-4041-afff-24b142263b78" />
+ 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
