@@ -31,11 +31,13 @@ To create a 3D model from given orthographic projection.
 * Extrude the circle outward by 36 mm to create the cylindrical projection.
 * Check the final model using the Isometric View.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+## SKETCHES:
+
+<img width="617" height="426" alt="Screenshot 2026-11-29 165801" src="https://github.com/user-attachments/assets/132a07e5-f35a-4041-afff-24b142263b78" />
 
 ## OUTPUT:
-<img width="706" height="426" alt="Screenshot 2026-11-29 165801" src="https://github.com/user-attachments/assets/132a07e5-f35a-4041-afff-24b142263b78" />
- 
+<img width="951" height="667" alt="Screenshot 2026-12-03 205848" src="https://github.com/user-attachments/assets/61a5c0cf-2d81-481a-a9d9-d3784a5af128" />
+
+
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
